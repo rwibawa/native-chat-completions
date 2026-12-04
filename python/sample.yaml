@@ -1,0 +1,5 @@
+name: Native Chat Completions (Python)
+description: Run in-process streaming chat with the SDK v2 native ChatSession API.
+
+build: "python -m pip install -r requirements.txt"
+validate: "python -m compileall -q src"

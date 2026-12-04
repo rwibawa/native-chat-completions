@@ -1,0 +1,19 @@
+{
+  "name": "native-chat-completions",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "foundry-local-sdk": "^2.5.0",
+    "openai": "^7.69.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "allowScripts": {
+    "foundry-local-sdk@2.5.0": true
+  }
+}
