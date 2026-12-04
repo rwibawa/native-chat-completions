@@ -105,7 +105,7 @@ $ python src/app.py
 ```
 
 
-## 1. Native Chat Completions (Rust)
+## 2. Native Chat Completions (Rust)
 
 Non-streaming and streaming chat completions using the stateful v2 `ChatSession` API.
 
